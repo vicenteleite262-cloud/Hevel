@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@200;300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 12%;
+
+    --card: 0 0% 98%;
+    --card-foreground: 0 0% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 12%;
+
+    --primary: 271 56% 40%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 271 40% 18%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 270 10% 96%;
+    --muted-foreground: 0 0% 40%;
+
+    --accent: 271 56% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 270 10% 90%;
+    --input: 270 10% 90%;
+    --ring: 271 56% 40%;
+
+    --radius: 0.5rem;
+
+    --hevel-purple: 271 56% 40%;
+    --hevel-purple-foreground: 0 0% 100%;
+    --hevel-purple-light: 271 56% 55%;
+    --hevel-warm-gray: 270 10% 95%;
+    --hevel-lavender: 271 30% 92%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 271 30% 6%;
+    --foreground: 0 0% 95%;
+    --card: 271 30% 10%;
+    --card-foreground: 0 0% 95%;
+    --popover: 271 30% 8%;
+    --popover-foreground: 0 0% 95%;
+    --primary: 271 56% 50%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 271 40% 20%;
+    --secondary-foreground: 0 0% 95%;
+    --muted: 271 20% 15%;
+    --muted-foreground: 0 0% 60%;
+    --accent: 271 56% 55%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 271 20% 20%;
+    --input: 271 20% 20%;
+    --ring: 271 56% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+  h1, h2, h3, h4 {
+    font-family: 'Raleway', sans-serif;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: 'Raleway', sans-serif;
+  }
+  .font-body {
+    font-family: 'Montserrat', sans-serif;
+  }
+  .text-gradient-primary {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary to-hevel-purple-light;
+  }
+  .bg-warm {
+    @apply bg-hevel-warm-gray;
+  }
+  .section-padding {
+    @apply py-20 md:py-28 px-4 md:px-8;
+  }
+}
